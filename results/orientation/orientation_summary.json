@@ -1,0 +1,12 @@
+{
+  "n_test_images": 690,
+  "exact_10deg_bin_acc_%": 72.60869565217392,
+  "within_10deg_%": 86.37681159420289,
+  "within_20deg_%": 90.14492753623189,
+  "mean_abs_error_deg": 12.097999677533045,
+  "median_abs_error_deg": 1.155957825818838,
+  "n_exact_90deg_turns": 341,
+  "exact_90deg_turns_within_10deg_%": 88.85630498533725,
+  "real_test_images_rotated_by_model": 59,
+  "real_test_images_rotated_%": 8.55072463768116
+}

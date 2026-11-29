@@ -1,0 +1,7 @@
+Class,Precision,Recall,F1,Support
+COVID-19,99.55,96.52,98.01,230
+Normal,90.53,95.65,93.02,230
+Pneumonia,95.54,93.04,94.27,230
+Macro avg,95.21,95.07,95.10,690
+Weighted avg,95.21,95.07,95.10,690
+Accuracy,,,95.07,95% CI 93.3-96.7

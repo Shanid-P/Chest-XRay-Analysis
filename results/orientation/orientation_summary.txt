@@ -1,0 +1,10 @@
+n_test_images: 690
+exact_10deg_bin_acc_%: 72.61
+within_10deg_%: 86.38
+within_20deg_%: 90.14
+mean_abs_error_deg: 12.10
+median_abs_error_deg: 1.16
+n_exact_90deg_turns: 341
+exact_90deg_turns_within_10deg_%: 88.86
+real_test_images_rotated_by_model: 59
+real_test_images_rotated_%: 8.55

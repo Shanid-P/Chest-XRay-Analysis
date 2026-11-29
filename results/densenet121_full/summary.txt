@@ -1,0 +1,10 @@
+MAIN RUN: densenet121_full
+Images train/val/test: 3201/684/690 | parameters: 6.96M
+Best epoch: 8 | best val acc: 97.08% | best val loss: 0.1059
+Test accuracy: 95.07% (95% CI 93.33-96.67)
+Test macro-F1: 95.10% | macro ROC-AUC: 0.9908
+  COVID-19: precision 99.55%  recall 96.52%  F1 98.01%  (230 images)
+  Normal: precision 90.53%  recall 95.65%  F1 93.02%  (230 images)
+  Pneumonia: precision 95.54%  recall 93.04%  F1 94.27%  (230 images)
+Pneumonia predicted as Normal: 16
+Overfitting verdict: not computed (use --extras)

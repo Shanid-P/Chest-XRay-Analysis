@@ -1,0 +1,36 @@
+Epoch [1/15] Loss: 0.3473 Training Accuracy: 88.32% | Validation Accuracy: 95.18%
+Epoch [2/15] Loss: 0.1891 Training Accuracy: 94.00% | Validation Accuracy: 96.20%
+Epoch [3/15] Loss: 0.1408 Training Accuracy: 95.31% | Validation Accuracy: 94.74%
+Epoch [4/15] Loss: 0.1180 Training Accuracy: 96.28% | Validation Accuracy: 96.35%
+Epoch [5/15] Loss: 0.0907 Training Accuracy: 97.09% | Validation Accuracy: 96.49%
+Epoch [6/15] Loss: 0.0735 Training Accuracy: 97.81% | Validation Accuracy: 95.03%
+Epoch [7/15] Loss: 0.0538 Training Accuracy: 98.44% | Validation Accuracy: 92.84%
+Epoch [8/15] Loss: 0.0401 Training Accuracy: 99.06% | Validation Accuracy: 97.08%
+Epoch [9/15] Loss: 0.0318 Training Accuracy: 99.22% | Validation Accuracy: 96.64%
+Epoch [10/15] Loss: 0.0223 Training Accuracy: 99.59% | Validation Accuracy: 96.93%
+Epoch [11/15] Loss: 0.0332 Training Accuracy: 99.66% | Validation Accuracy: 96.64%
+Epoch [12/15] Loss: 0.0164 Training Accuracy: 99.66% | Validation Accuracy: 96.93%
+Epoch [13/15] Loss: 0.0228 Training Accuracy: 99.84% | Validation Accuracy: 96.64%
+Epoch [14/15] Loss: 0.0214 Training Accuracy: 99.88% | Validation Accuracy: 96.78%
+Epoch [15/15] Loss: 0.0133 Training Accuracy: 99.94% | Validation Accuracy: 96.64%
+Number of misclassified images: 34
+Pneumonia predicted as Normal: 16
+
+Confusion Matrix:
+[[222   7   1]
+ [  1 220   9]
+ [  0  16 214]]
+
+Best Validation Accuracy: 97.08%
+Final Test Accuracy: 95.07%
+
+Classification Report:
+              precision    recall  f1-score   support
+
+       covid       1.00      0.97      0.98       230
+      normal       0.91      0.96      0.93       230
+   pneumonia       0.96      0.93      0.94       230
+
+    accuracy                           0.95       690
+   macro avg       0.95      0.95      0.95       690
+weighted avg       0.95      0.95      0.95       690

@@ -1,0 +1,78 @@
+{
+  "run": "densenet121_full",
+  "config": {
+    "name": "densenet121_full",
+    "epochs": 15,
+    "no_orient": false,
+    "no_augment": false,
+    "no_pretrained": false,
+    "recovered": true
+  },
+  "device": "cuda",
+  "n_params": 6956931,
+  "epochs_run": 15,
+  "train_time_s": NaN,
+  "best_epoch": 8,
+  "best_val_acc": 97.07602339181287,
+  "best_val_loss": 0.10592538219936497,
+  "test_acc": 95.07246376811594,
+  "test_loss": 0.15743225359153745,
+  "test_acc_ci95": [
+    93.33333333333333,
+    96.66666666666667
+  ],
+  "report": {
+    "covid": {
+      "precision": 0.9955156950672646,
+      "recall": 0.9652173913043478,
+      "f1-score": 0.9801324503311258,
+      "support": 230.0
+    },
+    "normal": {
+      "precision": 0.9053497942386831,
+      "recall": 0.9565217391304348,
+      "f1-score": 0.9302325581395349,
+      "support": 230.0
+    },
+    "pneumonia": {
+      "precision": 0.9553571428571429,
+      "recall": 0.9304347826086956,
+      "f1-score": 0.9427312775330396,
+      "support": 230.0
+    },
+    "accuracy": 0.9507246376811594,
+    "macro avg": {
+      "precision": 0.9520742107210302,
+      "recall": 0.9507246376811594,
+      "f1-score": 0.9510320953345669,
+      "support": 690.0
+    },
+    "weighted avg": {
+      "precision": 0.9520742107210303,
+      "recall": 0.9507246376811594,
+      "f1-score": 0.9510320953345668,
+      "support": 690.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      222,
+      7,
+      1
+    ],
+    [
+      1,
+      220,
+      9
+    ],
+    [
+      0,
+      16,
+      214
+    ]
+  ],
+  "pneumonia_as_normal": 16,
+  "n_train": 3201,
+  "n_val": 684,
+  "n_test": 690
+}
